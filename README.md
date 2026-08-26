@@ -24,63 +24,79 @@ Categorical columns: Category, Product, Region
 Date column: Date
 Missing values were identified in Value and Sales.
 Duplicate records were also checked during the analysis.
+
 # 🛠️ Tools & Technologies
 Python
 Pandas
 NumPy
 Matplotlib
 Jupyter Notebook
-🔍 EDA Performed
 
+# 🔍 EDA Performed
+The following analyses were performed:
 
-# The following analyses were performed:
-
-Data Cleaning & Inspection
+# Data Cleaning & Inspection
 Dataset structure and data types
 Missing-value analysis
 Duplicate detection
 Date conversion
 Missing-value percentage
-Statistical Analysis
+
+# Statistical Analysis
 Mean
 Median
 Minimum
 Maximum
 Standard deviation
 Correlation analysis
-Grouped Analysis
+
+# Grouped Analysis
 Sales by Category
 Sales by Product
 Sales by Region
 Product + Region analysis
 Category + Product analysis
-Date Analysis
+
+# Date Analysis
 Year, Month and Day extraction
 Sales by Date
 Highest and lowest sales dates
-Data Visualization
+
+# Data Visualization
 Histogram
 Boxplot
 Bar charts
 Scatter plot
+
 # 📊 Key Insights
-Sales by Category
-Category	Total Sales	Average Sales
-A	8,527	609.07
-B	7,425	571.15
-C	9,676	509.26
+# Sales by Category
+| Category | Total Sales | Average Sales |
+| -------- | ----------: | ------------: |
+| A        |       8,527 |        609.07 |
+| B        |       7,425 |        571.15 |
+| C        |        9,676|        509.26 |
+
 Category C generated the highest total Sales.
+
 Category A had the highest average Sales.
+
 This shows that total Sales and average Sales can tell different stories.
 Sales by Product
+
 Product3 generated the highest total Sales: 9,631.
+
 Product3 also had the highest number of observations (19).
+
 However, Product3 had the lowest average Sales among the three products.
-Sales by Region
+
+# Sales by Region
 West generated the highest total Sales: 7,445.
+
 South had the highest average Sales: 644.75.
+
 West had the lowest average Sales: 465.31.
-Value vs Sales
+
+# Value vs Sales
 
 The correlation between Value and Sales was approximately:
 
@@ -98,7 +114,8 @@ Total Sales by Product
 Total Sales by Region
 Average Sales by Category
 Relationship between Value and Sales
-🧹 Missing Value Handling
+
+# 🧹 Missing Value Handling
 
 The dataset contained:
 
