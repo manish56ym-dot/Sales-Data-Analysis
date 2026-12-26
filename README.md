@@ -1,129 +1,54 @@
-# Sales-Data-Analysis
-Exploratory Data Analysis of a sales dataset using Python, Pandas, NumPy, and Matplotlib.
+# 📊 Sales Data Analysis
 
-📊 Sales Data Analysis — Exploratory Data Analysis
-📌 Project Overview
+Exploratory Data Analysis (EDA) of a small sales dataset using Python, Pandas, NumPy and Matplotlib. The goal is to understand sales across categories, products and regions, and to practise handling missing values.
 
-This project performs Exploratory Data Analysis (EDA) on a sales dataset using Python. The purpose of the analysis is to understand sales patterns across different products, categories, regions, and dates, while also identifying missing values, distributions, and relationships between numerical variables.
+## 📂 Dataset
 
-# 📂 About the Dataset
+`data.csv` has 50 rows and 6 columns.
 
-The dataset contains 50 records and includes the following columns:
+| Column | Description |
+| --- | --- |
+| Date | Date of the record |
+| Category | Category assigned to the record |
+| Value | Numerical value for the record |
+| Product | Product sold |
+| Sales | Sales amount |
+| Region | Region of the sale |
 
-# Column	Description
-Date	Date associated with the sales record
-Category	Category assigned to the record
-Value	Numerical value associated with the record
-Product	Product associated with the sales record
-Sales	Sales amount for the record
-Region	Region where the sale occurred
-Dataset Characteristics
-Rows: 50
-Numerical columns: Value, Sales
-Categorical columns: Category, Product, Region
-Date column: Date
-Missing values were identified in Value and Sales.
-Duplicate records were also checked during the analysis.
+Missing values: `Value` has 3 (6%) and `Sales` has 4 (8%). Mean-based filling is shown in the notebook, with the original columns kept unchanged.
 
-# 🛠️ Tools & Technologies
-Python
-Pandas
-NumPy
-Matplotlib
-Jupyter Notebook
+## 🔍 Analysis
 
-# 🔍 EDA Performed
-The following analyses were performed:
+- **Cleaning:** data types, missing values, duplicates, date conversion
+- **Statistics:** mean, median, minimum, maximum, standard deviation, correlation
+- **Grouping:** sales by category, product and region, plus combinations
+- **Dates:** year, month and day, highest and lowest sales dates
+- **Charts:** histogram, box plot, bar charts, scatter plot
 
-# Data Cleaning & Inspection
-Dataset structure and data types
-Missing-value analysis
-Duplicate detection
-Date conversion
-Missing-value percentage
+## 📈 Key Insights
 
-# Statistical Analysis
-Mean
-Median
-Minimum
-Maximum
-Standard deviation
-Correlation analysis
-
-# Grouped Analysis
-Sales by Category
-Sales by Product
-Sales by Region
-Product + Region analysis
-Category + Product analysis
-
-# Date Analysis
-Year, Month and Day extraction
-Sales by Date
-Highest and lowest sales dates
-
-# Data Visualization
-Histogram
-Boxplot
-Bar charts
-Scatter plot
-
-# 📊 Key Insights
-# Sales by Category
 | Category | Total Sales | Average Sales |
-| -------- | ----------: | ------------: |
-| A        |       8,527 |        609.07 |
-| B        |       7,425 |        571.15 |
-| C        |        9,676|        509.26 |
+| --- | ---: | ---: |
+| A | 8,527 | 609.07 |
+| B | 7,425 | 571.15 |
+| C | 9,676 | 509.26 |
 
-Category C generated the highest total Sales.
+- Category C has the highest total sales, but Category A has the highest average.
+- Product3 has the highest total (9,631) and the most records (19), but the lowest average of the three products.
+- West has the highest total (7,445) and the lowest average (465.31). South has the highest average (644.75).
+- `Value` and `Sales` have a weak negative correlation (about -0.307).
 
-Category A had the highest average Sales.
+The main lesson: totals and averages can tell different stories. With only 50 rows, these results are practice findings, not firm conclusions.
 
-This shows that total Sales and average Sales can tell different stories.
-Sales by Product
+## 🚀 How to Run
 
-Product3 generated the highest total Sales: 9,631.
+```bash
+git clone https://github.com/manish56ym-dot/Sales-Data-Analysis.git
+cd Sales-Data-Analysis
+pip install pandas numpy matplotlib jupyter
+jupyter notebook 01_projects.ipynb
+```
 
-Product3 also had the highest number of observations (19).
+## 👨‍💻 Author
 
-However, Product3 had the lowest average Sales among the three products.
-
-# Sales by Region
-West generated the highest total Sales: 7,445.
-
-South had the highest average Sales: 644.75.
-
-West had the lowest average Sales: 465.31.
-
-# Value vs Sales
-
-The correlation between Value and Sales was approximately:
-
--0.307
-
-This indicates a weak negative linear relationship between the two variables.
-
-# 📈 Visualizations
-
-The project includes visualizations for:
-
-Sales distribution
-Sales outliers
-Total Sales by Product
-Total Sales by Region
-Average Sales by Category
-Relationship between Value and Sales
-
-# 🧹 Missing Value Handling
-
-The dataset contained:
-
-Value → 3 missing values (6%)
-Sales → 4 missing values (8%)
-
-Mean-based filling was demonstrated while keeping the original columns unchanged.
-
-# # 💡 Conclusion
-
-The EDA provides an overview of sales performance across products, categories, and regions. The analysis demonstrates how different metrics such as total Sales, average Sales, frequency, and correlation can reveal different aspects of the dataset.
+**Manish Kumar** | [GitHub](https://github.com/manish56ym-dot)
